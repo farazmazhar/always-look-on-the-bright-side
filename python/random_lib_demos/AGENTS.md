@@ -44,6 +44,7 @@ Each library gets its own **numbered** folder:
 17-fastapi-streaming/
 18-django/
 19-django-rest-framework/
+20-streamable-http/
 ```
 
 Inside every folder you will find:
@@ -74,6 +75,7 @@ Inside every folder you will find:
 17. `fastapi-streaming` — SSE streaming for LLM chat APIs with FastAPI
 18. `django` — the batteries-included web framework (ORM, forms, admin, auth)
 19. `django-rest-framework` — JSON APIs on Django (serializers, ViewSets, routers)
+20. `streamable-http` — the HTTP transport under streaming (chunked transfer encoding, streaming responses & requests)
 
 ## Conventions
 
@@ -88,7 +90,7 @@ Inside every folder you will find:
 
 ## Adding a new library demo
 
-1. Pick the next number (15, 16, ...).
+1. Pick the next number (20, 21, ...).
 2. `mkdir NN-library-name`
 3. Write `README.md` and `demo.py`.
 4. `source .venv/bin/activate && pip install <library>`

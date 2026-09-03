@@ -73,7 +73,7 @@ Notebooks, experiments, and demos of libraries I'm exploring.
 
 | Folder | Description |
 |--------|-------------|
-| `random_lib_demos/` | 19 demos of random Python libraries (pydantic, FastAPI streaming, Django, DRF, dishka, nicegui, faker, graphlib, and more) |
+| `random_lib_demos/` | 20 demos of random Python libraries (pydantic, FastAPI streaming, streamable HTTP, Django, DRF, dishka, nicegui, faker, graphlib, and more) |
 | `enhancing-maingate-ipcam-with-opencv/` | OpenCV + `face_recognition` running against an IP camera (Jupyter notebook) |
 | `prettymaps-demo/` | Experimenting with the `prettymaps` mapping library (Jupyter notebook) |
 | `cython-demo/` | Cython experiment |
