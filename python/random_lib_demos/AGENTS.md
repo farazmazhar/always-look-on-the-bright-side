@@ -45,6 +45,10 @@ Each library gets its own **numbered** folder:
 18-django/
 19-django-rest-framework/
 20-streamable-http/
+21-tabulate-vs-prettytable/
+22-rich/
+23-typer/
+24-tinydb/
 ```
 
 Inside every folder you will find:
@@ -76,6 +80,10 @@ Inside every folder you will find:
 18. `django` — the batteries-included web framework (ORM, forms, admin, auth)
 19. `django-rest-framework` — JSON APIs on Django (serializers, ViewSets, routers)
 20. `streamable-http` — the HTTP transport under streaming (chunked transfer encoding, streaming responses & requests)
+21. `tabulate-vs-prettytable` — side-by-side comparison of the two terminal table libraries
+22. `rich` — beautiful terminal output (tables, panels, trees, progress bars, syntax, markdown)
+23. `typer` — CLIs generated from type hints (built on click)
+24. `tinydb` — tiny NoSQL document database stored in a single JSON file
 
 ## Conventions
 
@@ -90,7 +98,7 @@ Inside every folder you will find:
 
 ## Adding a new library demo
 
-1. Pick the next number (20, 21, ...).
+1. Pick the next number (24, 25, ...).
 2. `mkdir NN-library-name`
 3. Write `README.md` and `demo.py`.
 4. `source .venv/bin/activate && pip install <library>`
