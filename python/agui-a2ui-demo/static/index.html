@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AG-UI and A2UI, side by side</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav role="tablist" aria-label="Lessons">
+        <button type="button" role="tab" data-lesson="agui">1. AG-UI</button>
+        <button type="button" role="tab" data-lesson="a2ui">2. A2UI</button>
+        <button type="button" role="tab" data-lesson="both">3. Together</button>
+      </nav>
+      <div class="tools">
+        <button type="button" id="model" title="Choose a model">Loading…</button>
+        <span id="account"></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="stage" aria-label="Demo">
+        <div class="lesson">
+          <p id="intro"></p>
+          <ol id="steps"></ol>
+        </div>
+        <div id="party" class="drawn agui"></div>
+        <div id="feed" aria-live="polite"></div>
+        <div id="dock"></div>
+        <form id="composer">
+          <input id="prompt" autocomplete="off" placeholder="Write to the agent" aria-label="Message" />
+          <button id="send" class="primary">Send</button>
+          <button id="stop" type="button" hidden>Stop</button>
+          <button id="restart" type="button">Start over</button>
+        </form>
+      </section>
+
+      <aside aria-label="Explanations">
+        <div class="aside-head">
+          <div role="tablist">
+            <button type="button" role="tab" data-tab="story" aria-selected="true">What just happened</button>
+            <button type="button" role="tab" data-tab="wire" aria-selected="false">Raw messages</button>
+          </div>
+          <p class="key">
+            <span class="swatch agui">AG-UI</span>
+            <span class="swatch a2ui">A2UI</span>
+            <span class="swatch both">both</span>
+          </p>
+        </div>
+        <div id="story" role="tabpanel"></div>
+        <div id="wire" role="tabpanel" hidden></div>
+      </aside>
+    </main>
+
+    <dialog id="models" aria-labelledby="models-title">
+      <div class="dialog-head">
+        <h2 id="models-title">Choose a model</h2>
+        <button type="button" id="model-close">Close</button>
+      </div>
+      <p id="model-note" class="hint">Sign in with OpenRouter to use a real model. <a href="/auth/login">Sign in</a></p>
+      <input id="model-search" type="search" placeholder="Search, for example deepseek flash" aria-label="Search models" />
+      <div id="model-list"></div>
+    </dialog>
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>
