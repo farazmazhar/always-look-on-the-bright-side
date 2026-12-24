@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A2UI Playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0&display=block"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">A2</span>
+        <div>
+          <h1>A2UI Playground</h1>
+          <p class="sub">An LLM sends declarative UI as JSON. This page renders it.</p>
+        </div>
+      </div>
+      <div class="status">
+        <span id="model-badge" class="badge">loading…</span>
+        <button id="replay-btn" class="ghost" type="button" title="Play a saved stream (no LLM call)">
+          Replay sample
+        </button>
+        <button id="reset-btn" class="ghost" type="button">Reset</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="canvas" aria-label="Rendered UI">
+        <div id="feed" class="feed">
+          <div id="empty" class="empty">
+            <p class="empty-title">Ask for a UI</p>
+            <p>The agent answers only with A2UI messages. Try one of these:</p>
+            <div class="suggestions" id="suggestions">
+              <button type="button">A table booking form for an Italian restaurant</button>
+              <button type="button">A to-do list with three tasks and an add form</button>
+              <button type="button">Compare three laptop plans in cards with a "choose" button each</button>
+              <button type="button">A settings panel with tabs for Profile and Notifications</button>
+            </div>
+          </div>
+        </div>
+        <form id="composer" class="composer">
+          <textarea id="prompt" rows="1" placeholder="Describe the UI you want…" required></textarea>
+          <button id="send-btn" type="submit" class="primary">Send</button>
+        </form>
+      </section>
+
+      <aside class="inspector" aria-label="Protocol inspector">
+        <div class="insp-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-tab="stream">Message stream</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="data">Data model</button>
+        </div>
+        <div id="tab-stream" class="insp-panel">
+          <ol id="log" class="log"></ol>
+        </div>
+        <div id="tab-data" class="insp-panel" hidden>
+          <div id="datamodels"></div>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

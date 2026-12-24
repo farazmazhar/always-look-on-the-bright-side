@@ -13,6 +13,8 @@ Personal learning repo organized by language/platform. No shared build system �
   - `AZ-900/` — Microsoft Azure Fundamentals (AZ-900) study notes, organized as numbered markdown files covering cloud concepts, architecture, compute, networking, storage, identity/security, management/governance, plus a cheatsheet and index
 
 - **`python/`** — Python learning & experiments
+  - `a2ui-demo/` — A2UI (Agent-to-User Interface) v1.0 playground: an OpenRouter LLM streams declarative UI JSON over SSE (FastAPI) to a hand-written vanilla JS renderer with a protocol inspector
+  - `agui-a2ui-demo/` — AG-UI and A2UI in three lessons (each alone, then A2UI carried inside AG-UI) around a dinner-party planner: every on-screen element has a badge explaining the protocol feature behind it; OpenRouter sign-in (OAuth PKCE) and model picker, plus a scripted agent that needs no login
   - `enhancing-maingate-ipcam-with-opencv/` — Jupyter notebook for OpenCV + face_recognition on IP camera
   - `prettymaps-demo/` — Jupyter notebook for prettymaps experimentation
 
