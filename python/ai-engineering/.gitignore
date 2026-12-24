@@ -1,0 +1,6 @@
+# The repository root ignores ".env.*" to protect secrets.
+# Keep the template visible so a new user can copy it.
+!.env.example
+
+# Local tool caches.
+.ruff_cache/
