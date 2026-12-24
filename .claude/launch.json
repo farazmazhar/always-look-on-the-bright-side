@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "a2ui-demo",
+      "runtimeExecutable": "python/a2ui-demo/.venv/bin/python",
+      "runtimeArgs": [
+        "python/a2ui-demo/server.py"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "ag-ui-demo",
+      "runtimeExecutable": "python/ag-ui-demo/.venv/bin/python",
+      "runtimeArgs": [
+        "python/ag-ui-demo/server.py"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "agui-a2ui-demo",
+      "runtimeExecutable": "python/agui-a2ui-demo/.venv/bin/python",
+      "runtimeArgs": [
+        "python/agui-a2ui-demo/server.py"
+      ],
+      "port": 8767
+    }
+  ]
+}
