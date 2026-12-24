@@ -14,6 +14,7 @@ Personal learning repo organized by language/platform. No shared build system �
 
 - **`python/`** — Python learning & experiments
   - `a2ui-demo/` — A2UI (Agent-to-User Interface) v1.0 playground: an OpenRouter LLM streams declarative UI JSON over SSE (FastAPI) to a hand-written vanilla JS renderer with a protocol inspector
+  - `ag-ui-demo/` — AG-UI (Agent-User Interaction Protocol) 1.0 trip planner: a FastAPI agent streams typed events to a vanilla JS app built on the official client, showing shared state, frontend tools, approval interrupts, and an event inspector; runs without an API key
   - `agui-a2ui-demo/` — AG-UI and A2UI in three lessons (each alone, then A2UI carried inside AG-UI) around a dinner-party planner: every on-screen element has a badge explaining the protocol feature behind it; OpenRouter sign-in (OAuth PKCE) and model picker, plus a scripted agent that needs no login
   - `enhancing-maingate-ipcam-with-opencv/` — Jupyter notebook for OpenCV + face_recognition on IP camera
   - `prettymaps-demo/` — Jupyter notebook for prettymaps experimentation

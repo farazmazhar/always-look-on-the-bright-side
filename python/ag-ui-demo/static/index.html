@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trip planner · AG-UI demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Trip planner</h1>
+        <p class="sub">An AG-UI demo: you and an agent share one board</p>
+      </div>
+      <div class="controls">
+        <label>Brain
+          <select id="brain">
+            <option value="scripted">Scripted (no key)</option>
+            <option value="llm" disabled>LLM (needs a key)</option>
+          </select>
+        </label>
+        <button id="new-trip" type="button">New trip</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="chat" aria-label="Chat">
+        <div id="feed" class="feed" aria-live="polite">
+          <div id="suggestions" class="suggestions">
+            <p>Try these in order:</p>
+            <button type="button">Plan a 3-day trip to Lisbon</button>
+            <button type="button">Make it fit the budget</button>
+            <button type="button">Book it</button>
+            <button type="button">Switch to dark mode</button>
+          </div>
+        </div>
+        <div id="dock" class="dock" hidden></div>
+        <form id="composer" class="composer">
+          <input id="prompt" autocomplete="off" aria-label="Message" placeholder="Where do you want to go?" />
+          <button id="send" class="primary" type="submit">Send</button>
+          <button id="stop" type="button" hidden>Stop</button>
+        </form>
+      </section>
+
+      <section id="board" class="board" aria-label="Trip board"></section>
+
+      <aside class="inspector" aria-label="Protocol inspector">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-tab="events">Events</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="state">Shared state</button>
+        </div>
+        <ol id="events" class="log" role="tabpanel"></ol>
+        <pre id="state" class="state" role="tabpanel" hidden></pre>
+      </aside>
+    </main>
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+ag-ui-protocol>=1.0,<2
+fastapi>=0.115
+uvicorn>=0.32
+openai>=1.50
+jsonpatch>=1.33
+python-dotenv>=1.0

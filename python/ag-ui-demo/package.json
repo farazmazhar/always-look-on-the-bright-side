@@ -1,0 +1,12 @@
+{
+  "name": "ag-ui-demo-vendor",
+  "private": true,
+  "description": "Only needed to rebuild static/vendor/ag-ui-client.js. The demo runs without Node.",
+  "scripts": {
+    "vendor": "esbuild @ag-ui/client --bundle --minify --format=esm --platform=browser --outfile=static/vendor/ag-ui-client.js"
+  },
+  "devDependencies": {
+    "@ag-ui/client": "1.0.7",
+    "esbuild": "^0.25.0"
+  }
+}
