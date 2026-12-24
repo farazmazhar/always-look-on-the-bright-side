@@ -1,0 +1,13 @@
+---
+title: "Quarto (R) on Blob Storage"
+engine: knitr
+format:
+  html:
+    embed-resources: true
+---
+
+Rendered by `r R.version.string` at `r format(Sys.time(), tz = "UTC", usetz = TRUE)`.
+
+```{r}
+plot(pressure)
+```

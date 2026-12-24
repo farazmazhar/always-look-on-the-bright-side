@@ -1,0 +1,12 @@
+---
+title: "R Markdown on Blob Storage"
+output:
+  html_document:
+    self_contained: true
+---
+
+Rendered by `r R.version.string` at `r format(Sys.time(), tz = "UTC", usetz = TRUE)`.
+
+```{r}
+plot(cars)
+```

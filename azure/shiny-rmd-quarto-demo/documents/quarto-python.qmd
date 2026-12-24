@@ -1,0 +1,22 @@
+---
+title: "Quarto (Python) on Blob Storage"
+engine: jupyter
+jupyter: python3
+format:
+  html:
+    embed-resources: true
+---
+
+```{python}
+import platform
+from datetime import datetime, timezone
+
+print(f"Rendered by Python {platform.python_version()} at {datetime.now(timezone.utc):%Y-%m-%d %H:%M:%S} UTC")
+```
+
+```{python}
+import matplotlib.pyplot as plt
+
+plt.plot([n**2 for n in range(20)])
+plt.show()
+```
